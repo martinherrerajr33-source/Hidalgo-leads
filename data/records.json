@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-03T08:42:57.061016+00:00",
+  "fetched_at": "2026-12-04T15:42:09.006715+00:00",
   "source": "Hidalgo County Clerk (publicsearch.us) + Hidalgo CAD",
-  "date_range": "2026-11-26 to 2026-12-03",
-  "total": 2,
+  "date_range": "2026-11-27 to 2026-12-04",
+  "total": 3,
   "with_address": 2,
   "records": [
     {
@@ -54,6 +54,31 @@
         "New this week"
       ],
       "score": 50
+    },
+    {
+      "doc_num": "",
+      "doc_type": "LIS PENDENS",
+      "filed": "2026-12-03",
+      "cat": "LP",
+      "cat_label": "Lis Pendens",
+      "owner": "2026-3810842",
+      "grantee": "--/--/--",
+      "amount": null,
+      "legal": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://hidalgo.tx.publicsearch.us",
+      "flags": [
+        "Lis pendens",
+        "New this week"
+      ],
+      "score": 45
     }
   ]
 }
