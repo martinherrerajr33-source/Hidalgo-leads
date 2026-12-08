@@ -1,35 +1,10 @@
 {
-  "fetched_at": "2026-12-07T20:32:11.006501+00:00",
+  "fetched_at": "2026-12-08T19:20:18.410956+00:00",
   "source": "Hidalgo County Clerk (publicsearch.us) + Hidalgo CAD",
-  "date_range": "2026-11-30 to 2026-12-07",
+  "date_range": "2026-12-01 to 2026-12-08",
   "total": 3,
-  "with_address": 3,
+  "with_address": 2,
   "records": [
-    {
-      "doc_num": "",
-      "doc_type": "LIS PENDENS",
-      "filed": "2026-11-30",
-      "cat": "LP",
-      "cat_label": "Lis Pendens",
-      "owner": "HIDALGO COUNTY",
-      "grantee": "PEREZ MATILDA M",
-      "amount": null,
-      "legal": "2026-3809699",
-      "prop_address": "N ALAMO RD, TX",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "TX",
-      "mail_zip": "",
-      "clerk_url": "https://hidalgo.tx.publicsearch.us",
-      "flags": [
-        "Lis pendens",
-        "New this week"
-      ],
-      "score": 50
-    },
     {
       "doc_num": "",
       "doc_type": "LIS PENDENS",
@@ -37,7 +12,7 @@
       "cat": "LP",
       "cat_label": "Lis Pendens",
       "owner": "TEXAS STATE OF",
-      "grantee": "HLAVINKA HOLDINGS 1 LLC",
+      "grantee": "HLAVINKA HOLDINGS 1 LLC+5\n, and 5 more",
       "amount": null,
       "legal": "2026-3810090",
       "prop_address": "BUSINESS 83, TX",
@@ -62,7 +37,7 @@
       "cat": "LP",
       "cat_label": "Lis Pendens",
       "owner": "TEXAS STATE OF",
-      "grantee": "TREVINO JESUS",
+      "grantee": "TREVINO JESUS+4\n, and 4 more",
       "amount": null,
       "legal": "2026-3810842",
       "prop_address": "BUSINESS 83, TX",
@@ -79,6 +54,30 @@
         "New this week"
       ],
       "score": 50
+    },
+    {
+      "doc_num": "",
+      "doc_type": "REL LIS PENDENS",
+      "filed": "2026-12-04",
+      "cat": "RELLP",
+      "cat_label": "Release of Lis Pendens",
+      "owner": "REYES LORENZO JR+1\n, and 1 more",
+      "grantee": "REYES CASSANDRA+1\n, and 1 more",
+      "amount": null,
+      "legal": "2026-3811104",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://hidalgo.tx.publicsearch.us",
+      "flags": [
+        "New this week"
+      ],
+      "score": 35
     }
   ]
 }
