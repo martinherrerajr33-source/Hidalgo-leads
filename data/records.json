@@ -1,35 +1,10 @@
 {
-  "fetched_at": "2026-12-08T19:20:18.410956+00:00",
+  "fetched_at": "2026-12-09T22:04:21.628325+00:00",
   "source": "Hidalgo County Clerk (publicsearch.us) + Hidalgo CAD",
-  "date_range": "2026-12-01 to 2026-12-08",
-  "total": 3,
-  "with_address": 2,
+  "date_range": "2026-12-02 to 2026-12-09",
+  "total": 2,
+  "with_address": 1,
   "records": [
-    {
-      "doc_num": "",
-      "doc_type": "LIS PENDENS",
-      "filed": "2026-12-01",
-      "cat": "LP",
-      "cat_label": "Lis Pendens",
-      "owner": "TEXAS STATE OF",
-      "grantee": "HLAVINKA HOLDINGS 1 LLC+5\n, and 5 more",
-      "amount": null,
-      "legal": "2026-3810090",
-      "prop_address": "BUSINESS 83, TX",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "TX",
-      "mail_zip": "",
-      "clerk_url": "https://hidalgo.tx.publicsearch.us",
-      "flags": [
-        "Lis pendens",
-        "New this week"
-      ],
-      "score": 50
-    },
     {
       "doc_num": "",
       "doc_type": "LIS PENDENS",
