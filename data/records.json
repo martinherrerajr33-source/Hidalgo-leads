@@ -1,58 +1,8 @@
 {
-  "fetched_at": "2026-12-10T23:47:28.653842+00:00",
+  "fetched_at": "2026-12-17T14:01:09.460960+00:00",
   "source": "Hidalgo County Clerk (publicsearch.us) + Hidalgo CAD",
-  "date_range": "2026-12-03 to 2026-12-10",
-  "total": 2,
-  "with_address": 1,
-  "records": [
-    {
-      "doc_num": "",
-      "doc_type": "LIS PENDENS",
-      "filed": "2026-12-03",
-      "cat": "LP",
-      "cat_label": "Lis Pendens",
-      "owner": "TEXAS STATE OF",
-      "grantee": "TREVINO JESUS+4\n, and 4 more",
-      "amount": null,
-      "legal": "2026-3810842",
-      "prop_address": "BUSINESS 83, TX",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "TX",
-      "mail_zip": "",
-      "clerk_url": "https://hidalgo.tx.publicsearch.us",
-      "flags": [
-        "Lis pendens",
-        "New this week"
-      ],
-      "score": 50
-    },
-    {
-      "doc_num": "",
-      "doc_type": "REL LIS PENDENS",
-      "filed": "2026-12-04",
-      "cat": "RELLP",
-      "cat_label": "Release of Lis Pendens",
-      "owner": "REYES LORENZO JR+1\n, and 1 more",
-      "grantee": "REYES CASSANDRA+1\n, and 1 more",
-      "amount": null,
-      "legal": "2026-3811104",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://hidalgo.tx.publicsearch.us",
-      "flags": [
-        "New this week"
-      ],
-      "score": 35
-    }
-  ]
+  "date_range": "2026-12-10 to 2026-12-17",
+  "total": 0,
+  "with_address": 0,
+  "records": []
 }
